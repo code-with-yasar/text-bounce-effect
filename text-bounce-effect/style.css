@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: navajowhite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+.text {
+    display: flex;
+    padding: 80px;
+    background: white;
+    border: 30px solid #000;
+    justify-content: center;
+    align-items: center;
+}
+
+span {
+    position: relative;
+    color: darkblue;
+    top: 20px;
+    display: inline-block;
+    font-size: 5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0 2px;
+    animation: bounce 0.4s ease infinite alternate;
+    text-shadow: 0 1px 0 #777, 0 2px 0 #777,
+    0 3px 0 #777, 0 4px 0 #777, 0 5px 0 #777, 0 6px 0 #777,
+    0 7px 0 transparent ;
+}
+
+h1 span:nth-child(2) {
+    animation-delay: 0.1s;
+}
+h1 span:nth-child(3) {
+    animation-delay: 0.2s;
+}
+h1 span:nth-child(4) {
+    animation-delay: 0.3s;
+}
+h1 span:nth-child(5) {
+    animation-delay: 0.4s;
+}
+h1 span:nth-child(6) {
+    animation-delay: 0.5s;
+}
+h1 span:nth-child(7) {
+    animation-delay: 0.6s;
+}
+@keyframes bounce {
+    100% {
+        top: -20px;
+        text-shadow: 0 1px 0 #333, 0 2px 0 #333,
+        0 3px 0 #333, 0 4px 0 #333, 0 60px 30px rgba(0, 0, 0, 0.3);
+    }
+}
